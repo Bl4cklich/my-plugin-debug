@@ -1,0 +1,99 @@
+@font-face {
+  font-family: 'IRANSans';
+  src: url('../fonts/IRANSansWeb.woff2') format('woff2'),
+       url('../fonts/IRANSansWeb.woff') format('woff');
+}
+
+body {
+  font-family: 'IRANSans', sans-serif;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+.login-box {
+  background: #272727;
+  border-radius: 24px;
+  padding: 32px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.2),
+    0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.logo {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, rgba(255,255,255,0.2), rgba(0,0,0,0.2));
+  border-radius: 20px;
+  border: 2px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.header {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+.input {
+  padding: 10px;
+  border: none;
+  border-radius: 12px;
+  background: #3a3a3a;
+  color: white;
+  font-size: 14px;
+}
+
+.input:focus {
+  border: 1px solid #fff;
+  outline: none;
+}
+
+.button {
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background: #373737;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.footer {
+  text-align: center;
+  font-size: 12px;
+  color: rgba(255,255,255,0.6);
+}
+
+.footer .link {
+  color: #fff;
+  text-decoration: underline;
+}
